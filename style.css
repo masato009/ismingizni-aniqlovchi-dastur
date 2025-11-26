@@ -1,0 +1,31 @@
+.conteyner{
+    text-align: center;
+    margin-top: 200px;
+    border: 1px solid black;
+    margin-left: 500px;
+    margin-right: 500px;
+    padding: 100px;
+    border-radius: 10px;
+    box-shadow: 0 5px 5px 5px #5c555522;
+    background-color: rgb(240, 247, 255);
+}
+.conteyner input{
+    padding: 5px;
+    padding-right: 10px;
+    margin-right: 20px;
+    border-radius: 6px;
+    border: 0.5px solid #d1d1d1;
+}
+.btn{
+    height: 30px;
+    width: 100px;
+    color: #fff;
+    background-color: rgb(95, 119, 217);
+    border-radius: 7px;
+    transition: 0.3s;
+    border: none;
+    cursor: pointer;
+}
+.btn:hover {
+    background-color: rgb(76, 80, 121);
+}
